@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookCorner</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            background-color: rgb(107, 218, 255);
+            display:flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            width: 800px;
+            height: 470px;
+            /* background-color: rgb(75, 75, 206); */
+            border-radius: 30px;
+            display: flex;
+        }
+
+        .mainbox1 {
+            width: 400px;
+            background-color: rgb(75, 75, 206);
+            border-top-left-radius: 20px;
+            border-bottom-left-radius: 20px;
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .BookCorner {   
+            color: white;
+            text-shadow: 1px 1px 4px black;
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .para1 {
+            color: white;
+            display:flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .box1 {
+            width: 70px;
+            height: 70px;
+            font-size: 30px;
+            border-radius: 50px;
+            background-color: rgb(255, 123, 0);
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 10px orange;
+        }
+
+        .mainbox2 {
+        width: 400px;
+        background-color: white;
+        border-top-right-radius: 20px;
+        border-bottom-right-radius: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+        }
+
+        .Services {
+            color: rgb(0, 0, 0);
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding-top: 10px;
+        }
+
+        .heading2 {
+            width: 350px;
+            height: 50px;
+            background-color: green;
+            color: white;
+            background: linear-gradient(to right,  rgb(16, 174, 19), rgb(15, 137, 12));
+            border-radius: 10px;
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .heading3 {
+            width: 350px;
+            height: 100px;
+            background-color: orange;
+            color: white;
+            background: linear-gradient(to right, rgb(255, 115, 0), rgb(255, 149, 0));
+            box-shadow: 0 0 10px orange;
+            border-radius: 10px;
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <!-- Left Side -->
+    <div class="mainbox1">
+        <h1 class="BookCorner">BookCorner</h1>
+        <p class="para1">Your Reading Haven</p>
+        <p class="box1">📚</p>
+    </div>
+
+    <!-- Right Side -->
+    <div class="mainbox2">
+        <!-- Services we will provide-->
+        <h2 class="Services">Our Services</h2>
+        <!-- All the Services we provide-->
+        <h2 class="heading2">New & Used Books</h2>
+        <h2 class="heading2">Reading Corner Cafe</h2>
+        <h2 class="heading2">Book Club events</h2>
+        <!-- Footer of the book store location-->
+        <footer class="heading3">
+            <h2>Visit Our Store</h2>
+            <p>456 Libray Avenue</p>
+        </footer>
+        </div>
+
+
+    </div>
+</body>
+</html>
